@@ -1,13 +1,23 @@
 # freeCodeCamp Learning Journey
 
-A growing collection of JavaScript practice labs and study projects from the [freeCodeCamp curriculum](https://www.freecodecamp.org/learn/).
+A growing collection of JavaScript practice labs, workshops and study projects from the [freeCodeCamp curriculum](https://www.freecodecamp.org/learn/).
 
 ## JavaScript
 
-| Lab | Concepts | Source |
+10 exercises: 6 workshops and 4 labs.
+
+| Exercise | Concepts | Source |
 | --- | --- | --- |
 | Coding Fun Fact Guide | Variables, strings, concatenation, reassignment, console output | [View code](JavaScript/Fundamentals/coding-fun-fact-guide.js) |
 | Sentence Maker | Mutable variables, string templates, concatenation, console output | [View code](JavaScript/Fundamentals/sentence-maker.js) |
+| Greeting Bot | Variables, concatenation, reassignment | [View code](JavaScript/Fundamentals/greeting-bot.js) |
+| Teacher Chatbot | Template literals, length, indexing, indexOf() | [View code](JavaScript/Fundamentals/teacher-chatbot.js) |
+| String Inspector | includes(), slice() | [View code](JavaScript/Fundamentals/string-inspector.js) |
+| String Formatting | trim(), trimStart(), trimEnd(), casing, camelCase | [View code](JavaScript/Fundamentals/string-formatting.js) |
+| String Transformer | replace(), replaceAll(), repeat(), method chaining | [View code](JavaScript/Fundamentals/string-transformer.js) |
+| Debug Type Coercion Errors | Numbers, arithmetic, implicit type conversion | [View code](JavaScript/Fundamentals/debug-type-coercion.js) |
+| Debug Increment and Decrement Operator Errors | Prefix and postfix increment/decrement | [View code](JavaScript/Fundamentals/debug-increment-decrement.js) |
+| Conditional Statements and Comparison Operators | Booleans, if/else, comparison operators | [View code](JavaScript/Fundamentals/conditional-statements.js) |
 
 ## Repository structure
 
@@ -24,7 +34,7 @@ The empty directories are reserved for future work, not completed certifications
 
 ## Run locally
 
-With Node.js installed, run either example from the repository root:
+With Node.js installed, run any example from the repository root:
 
 ```sh
 node JavaScript/Fundamentals/coding-fun-fact-guide.js
