@@ -4,7 +4,7 @@ A growing collection of JavaScript practice labs, workshops and study projects f
 
 ## JavaScript
 
-20 exercises: 8 workshops and 12 labs.
+23 exercises: 9 workshops and 14 labs.
 
 | Exercise | Concepts | Source |
 | --- | --- | --- |
@@ -28,6 +28,9 @@ A growing collection of JavaScript practice labs, workshops and study projects f
 | Truncate a String Algorithm | String length, slice(), conditional returns | [View code](JavaScript/Fundamentals/truncate-string.js) |
 | Confirm the Ending Tool | String slicing, strict equality | [View code](JavaScript/Fundamentals/confirm-ending.js) |
 | Loan Qualification Checker | Functions, comparison operators, logical AND, if/else chains | [View code](JavaScript/Fundamentals/loan-qualification-checker.js) |
+| Calculator App | Reusable functions, arithmetic, square roots, division-by-zero handling | [View code](JavaScript/Fundamentals/calculator-app.js) |
+| Lunch Picker Program | Arrays, push(), unshift(), pop(), shift(), join(), random selection | [View code](JavaScript/Arrays/lunch-picker.js) |
+| Golf Score Translator | Conditional statements, numeric comparisons, string returns | [View code](JavaScript/Fundamentals/golf-score-translator.js) |
 
 ## Repository structure
 
