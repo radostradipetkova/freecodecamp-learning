@@ -4,7 +4,7 @@ A growing collection of JavaScript practice labs, workshops and study projects f
 
 ## JavaScript
 
-14 exercises: 7 workshops and 7 labs.
+20 exercises: 8 workshops and 12 labs.
 
 | Exercise | Concepts | Source |
 | --- | --- | --- |
@@ -22,6 +22,12 @@ A growing collection of JavaScript practice labs, workshops and study projects f
 | MathBot | Random numbers, rounding, minimum and maximum values | [View code](JavaScript/Fundamentals/mathbot.js) |
 | Boolean Check Function | Functions, typeof, strict equality, boolean primitives | [View code](JavaScript/Fundamentals/boolean-check-function.js) |
 | Email Masker | Functions, indexOf(), slice(), repeat(), string masking | [View code](JavaScript/Fundamentals/email-masker.js) |
+| Celsius to Fahrenheit Converter | Functions, arithmetic, temperature conversion | [View code](JavaScript/Fundamentals/celsius-to-fahrenheit.js) |
+| Card Counting Assistant | Switch statements, global state, ternary operators | [View code](JavaScript/Fundamentals/card-counting-assistant.js) |
+| Leap Year Calculator | Remainder operator, logical operators, conditionals | [View code](JavaScript/Fundamentals/leap-year-calculator.js) |
+| Truncate a String Algorithm | String length, slice(), conditional returns | [View code](JavaScript/Fundamentals/truncate-string.js) |
+| Confirm the Ending Tool | String slicing, strict equality | [View code](JavaScript/Fundamentals/confirm-ending.js) |
+| Loan Qualification Checker | Functions, comparison operators, logical AND, if/else chains | [View code](JavaScript/Fundamentals/loan-qualification-checker.js) |
 
 ## Repository structure
 
