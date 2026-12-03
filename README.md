@@ -4,7 +4,7 @@ A growing collection of JavaScript practice labs, workshops and study projects f
 
 ## JavaScript
 
-10 exercises: 6 workshops and 4 labs.
+12 exercises: 7 workshops and 5 labs.
 
 | Exercise | Concepts | Source |
 | --- | --- | --- |
@@ -18,6 +18,8 @@ A growing collection of JavaScript practice labs, workshops and study projects f
 | Debug Type Coercion Errors | Numbers, arithmetic, implicit type conversion | [View code](JavaScript/Fundamentals/debug-type-coercion.js) |
 | Debug Increment and Decrement Operator Errors | Prefix and postfix increment/decrement | [View code](JavaScript/Fundamentals/debug-increment-decrement.js) |
 | Conditional Statements and Comparison Operators | Booleans, if/else, comparison operators | [View code](JavaScript/Fundamentals/conditional-statements.js) |
+| Fortune Teller | Math.random(), Math.floor(), conditional statements | [View code](JavaScript/Fundamentals/fortune-teller.js) |
+| MathBot | Random numbers, rounding, minimum and maximum values | [View code](JavaScript/Fundamentals/mathbot.js) |
 
 ## Repository structure
 
