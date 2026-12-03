@@ -4,7 +4,7 @@ A growing collection of JavaScript practice labs, workshops and study projects f
 
 ## JavaScript
 
-12 exercises: 7 workshops and 5 labs.
+14 exercises: 7 workshops and 7 labs.
 
 | Exercise | Concepts | Source |
 | --- | --- | --- |
@@ -20,6 +20,8 @@ A growing collection of JavaScript practice labs, workshops and study projects f
 | Conditional Statements and Comparison Operators | Booleans, if/else, comparison operators | [View code](JavaScript/Fundamentals/conditional-statements.js) |
 | Fortune Teller | Math.random(), Math.floor(), conditional statements | [View code](JavaScript/Fundamentals/fortune-teller.js) |
 | MathBot | Random numbers, rounding, minimum and maximum values | [View code](JavaScript/Fundamentals/mathbot.js) |
+| Boolean Check Function | Functions, typeof, strict equality, boolean primitives | [View code](JavaScript/Fundamentals/boolean-check-function.js) |
+| Email Masker | Functions, indexOf(), slice(), repeat(), string masking | [View code](JavaScript/Fundamentals/email-masker.js) |
 
 ## Repository structure
 
