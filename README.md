@@ -4,7 +4,7 @@ A growing collection of JavaScript practice labs, workshops and study projects f
 
 ## JavaScript
 
-25 exercises: 10 workshops and 15 labs.
+28 exercises: 10 workshops and 18 labs.
 
 | Exercise | Concepts | Source |
 | --- | --- | --- |
@@ -33,6 +33,9 @@ A growing collection of JavaScript practice labs, workshops and study projects f
 | Golf Score Translator | Conditional statements, numeric comparisons, string returns | [View code](JavaScript/Fundamentals/golf-score-translator.js) |
 | Markdown to HTML Converter | Regular expressions, DOM manipulation, input events, live preview | [JavaScript](JavaScript/DOM/markdown-to-html-converter.js) · [HTML](JavaScript/DOM/index.html) · [CSS](JavaScript/DOM/styles.css) |
 | Grocery Shopping List | Arrays, push(), unshift(), pop(), shift(), index assignment | [View code](JavaScript/Arrays/grocery-shopping-list.js) |
+| Cargo Manifest Validator | Object validation, spread syntax, property checks, unit normalization | [View code](JavaScript/Objects/cargo-manifest-validator.js) |
+| Quiz Game | Arrays of objects, random selection, strict equality | [View code](JavaScript/Objects/quiz-game.js) |
+| Record Collection | Nested objects, dynamic properties, delete, array updates | [View code](JavaScript/Objects/record-collection.js) |
 
 ## Repository structure
 
