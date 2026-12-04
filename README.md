@@ -31,7 +31,7 @@ A growing collection of JavaScript practice labs, workshops and study projects f
 | Calculator App | Reusable functions, arithmetic, square roots, division-by-zero handling | [View code](JavaScript/Fundamentals/calculator-app.js) |
 | Lunch Picker Program | Arrays, push(), unshift(), pop(), shift(), join(), random selection | [View code](JavaScript/Arrays/lunch-picker.js) |
 | Golf Score Translator | Conditional statements, numeric comparisons, string returns | [View code](JavaScript/Fundamentals/golf-score-translator.js) |
-| Markdown to HTML Converter | Regular expressions, DOM manipulation, input events, live preview | [View code](JavaScript/DOM/markdown-to-html-converter.js) |
+| Markdown to HTML Converter | Regular expressions, DOM manipulation, input events, live preview | [JavaScript](JavaScript/DOM/markdown-to-html-converter.js) · [HTML](JavaScript/DOM/index.html) · [CSS](JavaScript/DOM/styles.css) |
 | Grocery Shopping List | Arrays, push(), unshift(), pop(), shift(), index assignment | [View code](JavaScript/Arrays/grocery-shopping-list.js) |
 
 ## Repository structure
@@ -57,7 +57,7 @@ node JavaScript/Fundamentals/coding-fun-fact-guide.js
 node JavaScript/Fundamentals/sentence-maker.js
 ```
 
-The Markdown to HTML Converter is a browser-based JavaScript exercise that requires the lab's supplied HTML and CSS. Its preview is for trusted local input only; sanitize HTML before public deployment.
+To run the Markdown to HTML Converter, open `JavaScript/DOM/index.html` in a browser after cloning the repository. The supplied HTML and CSS are included alongside the JavaScript solution. Its preview is for trusted local input only; sanitize HTML before public deployment.
 
 ## Learning notes
 
