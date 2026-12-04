@@ -4,7 +4,7 @@ A growing collection of JavaScript practice labs, workshops and study projects f
 
 ## JavaScript
 
-23 exercises: 9 workshops and 14 labs.
+25 exercises: 10 workshops and 15 labs.
 
 | Exercise | Concepts | Source |
 | --- | --- | --- |
@@ -31,6 +31,8 @@ A growing collection of JavaScript practice labs, workshops and study projects f
 | Calculator App | Reusable functions, arithmetic, square roots, division-by-zero handling | [View code](JavaScript/Fundamentals/calculator-app.js) |
 | Lunch Picker Program | Arrays, push(), unshift(), pop(), shift(), join(), random selection | [View code](JavaScript/Arrays/lunch-picker.js) |
 | Golf Score Translator | Conditional statements, numeric comparisons, string returns | [View code](JavaScript/Fundamentals/golf-score-translator.js) |
+| Markdown to HTML Converter | Regular expressions, DOM manipulation, input events, live preview | [View code](JavaScript/DOM/markdown-to-html-converter.js) |
+| Grocery Shopping List | Arrays, push(), unshift(), pop(), shift(), index assignment | [View code](JavaScript/Arrays/grocery-shopping-list.js) |
 
 ## Repository structure
 
@@ -38,6 +40,7 @@ A growing collection of JavaScript practice labs, workshops and study projects f
 JavaScript/
   Fundamentals/
   Arrays/
+  DOM/
   Objects/
   Algorithms/
 Certification-Projects/
@@ -47,12 +50,14 @@ The empty directories are reserved for future work, not completed certifications
 
 ## Run locally
 
-With Node.js installed, run any example from the repository root:
+With Node.js installed, run console-based examples from the repository root:
 
 ```sh
 node JavaScript/Fundamentals/coding-fun-fact-guide.js
 node JavaScript/Fundamentals/sentence-maker.js
 ```
+
+The Markdown to HTML Converter is a browser-based JavaScript exercise that requires the lab's supplied HTML and CSS. Its preview is for trusted local input only; sanitize HTML before public deployment.
 
 ## Learning notes
 
