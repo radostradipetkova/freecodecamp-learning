@@ -1,6 +1,6 @@
 # freeCodeCamp Learning Journey
 
-A growing collection of JavaScript practice labs, workshops and study projects from the [freeCodeCamp curriculum](https://www.freecodecamp.org/learn/).
+A growing collection of practice labs, workshops, daily challenges and study projects from the [freeCodeCamp curriculum](https://www.freecodecamp.org/learn/).
 
 ## JavaScript
 
@@ -37,6 +37,12 @@ A growing collection of JavaScript practice labs, workshops and study projects f
 | Quiz Game | Arrays of objects, random selection, strict equality | [View code](JavaScript/Objects/quiz-game.js) |
 | Record Collection | Nested objects, dynamic properties, delete, array updates | [View code](JavaScript/Objects/record-collection.js) |
 
+## Daily Coding Challenges
+
+| Challenge | Concepts | Solutions |
+| --- | --- | --- |
+| [Snowflake Generator](https://www.freecodecamp.org/learn/daily-coding-challenge/12-25) | String reversal, line breaks, whitespace preservation | [JavaScript](JavaScript/Daily-Challenges/snowflake-generator.js) · [Python](Python/Daily-Challenges/snowflake-generator.py) |
+
 ## Repository structure
 
 ```text
@@ -46,6 +52,9 @@ JavaScript/
   DOM/
   Objects/
   Algorithms/
+  Daily-Challenges/
+Python/
+  Daily-Challenges/
 Certification-Projects/
 ```
 
