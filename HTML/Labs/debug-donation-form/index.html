@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support the Library</title>
+</head>
+<body>
+  <main>
+    <h1>Support the Community Library</h1>
+    <p>Your contribution helps keep books and learning resources available to everyone.</p>
+    <form action="#" method="post">
+      <label for="donor-name">Full name</label>
+      <input id="donor-name" name="donor-name" type="text" autocomplete="name" required>
+
+      <label for="donor-email">Email address</label>
+      <input id="donor-email" name="donor-email" type="email" autocomplete="email" required>
+
+      <fieldset>
+        <legend>Choose a donation amount</legend>
+        <label><input type="radio" name="amount" value="10" required> $10</label>
+        <label><input type="radio" name="amount" value="25"> $25</label>
+        <label><input type="radio" name="amount" value="50"> $50</label>
+        <label for="custom-amount">Other amount</label>
+        <input id="custom-amount" name="custom-amount" type="number" min="1" step="1">
+      </fieldset>
+
+      <label for="message">Message (optional)</label>
+      <textarea id="message" name="message" rows="4"></textarea>
+      <button type="submit">Donate</button>
+    </form>
+  </main>
+</body>
+</html>

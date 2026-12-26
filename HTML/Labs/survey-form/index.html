@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Learning Resources Survey</title>
+</head>
+<body>
+  <main>
+    <h1>Learning Resources Survey</h1>
+    <p id="description">Share what helps you learn new skills.</p>
+    <form action="#" method="post">
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" autocomplete="name" required>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" autocomplete="email" required>
+
+      <label for="experience">Years of learning experience</label>
+      <input id="experience" name="experience" type="number" min="0" max="60">
+
+      <label for="resource">Most useful resource</label>
+      <select id="resource" name="resource">
+        <option value="">Choose one</option>
+        <option value="courses">Online courses</option>
+        <option value="books">Books</option>
+        <option value="projects">Hands-on projects</option>
+      </select>
+
+      <fieldset>
+        <legend>How do you prefer to learn?</legend>
+        <label><input type="radio" name="style" value="reading"> Reading</label>
+        <label><input type="radio" name="style" value="video"> Video lessons</label>
+        <label><input type="radio" name="style" value="practice"> Practice projects</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Which topics interest you? Select all that apply.</legend>
+        <label><input type="checkbox" name="topic" value="html"> HTML</label>
+        <label><input type="checkbox" name="topic" value="css"> CSS</label>
+        <label><input type="checkbox" name="topic" value="javascript"> JavaScript</label>
+      </fieldset>
+
+      <label for="comments">Anything else you would like to share?</label>
+      <textarea id="comments" name="comments" rows="4"></textarea>
+      <button type="submit">Submit survey</button>
+    </form>
+  </main>
+</body>
+</html>

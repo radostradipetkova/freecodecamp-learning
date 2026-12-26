@@ -2,6 +2,10 @@
 
 A growing collection of practice labs, workshops, daily challenges and study projects from the [freeCodeCamp curriculum](https://www.freecodecamp.org/learn/).
 
+## HTML
+
+The completed HTML labs and workshops are archived under [HTML](HTML/README.md), with task summaries and standalone `index.html` files for six labs and five workshops.
+
 ## JavaScript
 
 28 exercises: 10 workshops and 18 labs.

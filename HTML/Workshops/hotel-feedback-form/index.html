@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hotel Feedback</title>
+</head>
+<body>
+  <main>
+    <h1>Hotel Feedback Form</h1>
+    <p>Tell us about your stay so we can make your next visit even better.</p>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>About your stay</legend>
+        <label for="guest-name">Your name</label>
+        <input id="guest-name" name="guest-name" type="text" autocomplete="name" required>
+
+        <label for="guest-email">Email address</label>
+        <input id="guest-email" name="guest-email" type="email" autocomplete="email" required>
+
+        <label for="room-type">Room type</label>
+        <select id="room-type" name="room-type" required>
+          <option value="">Choose a room</option>
+          <option value="standard">Standard</option>
+          <option value="deluxe">Deluxe</option>
+          <option value="suite">Suite</option>
+        </select>
+      </fieldset>
+
+      <fieldset>
+        <legend>How was your stay?</legend>
+        <p>Would you recommend us?</p>
+        <label><input type="radio" name="recommend" value="yes" required> Yes</label>
+        <label><input type="radio" name="recommend" value="no"> No</label>
+
+        <label for="rating">Overall rating</label>
+        <select id="rating" name="rating" required>
+          <option value="">Choose a rating</option>
+          <option value="5">Excellent</option>
+          <option value="4">Good</option>
+          <option value="3">Okay</option>
+          <option value="2">Poor</option>
+          <option value="1">Very poor</option>
+        </select>
+
+        <label for="comments">Additional comments</label>
+        <textarea id="comments" name="comments" rows="5"></textarea>
+      </fieldset>
+
+      <button type="submit">Send feedback</button>
+    </form>
+  </main>
+</body>
+</html>
